@@ -1,0 +1,5 @@
+{
+  "/auth/page": "app/auth/page.js",
+  "/page": "app/page.js",
+  "/record/new/page": "app/record/new/page.js"
+}
